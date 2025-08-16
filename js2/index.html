@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice</title>
+    <!-- link swiper in css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- link cdnjs for icon?  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- link js swiper  -->
+     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js" defer></script>
+    
+</head>
+<body>
+    <div class="container5 ">
+        <h1 class="shoes">SHOES CART</h1>
+        <div class="flex"> 
+        <section class="big-box half1">
+            <div class="big-pic">
+                <div class="about-img">
+                    <img id="mainImage" src="main.jpg" alt="">
+                </div>
+                <!-- <div class="about-text">
+                    <h2>ABOUT US</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolore aspernatur voluptatum autem!</p>
+                </div> -->
+            </div>
+
+                <div class="small-box" id="thumbnailContainer">
+                    <button class="img"><img src="images (1).jpg" alt=""></button>
+                    <button class="img"><img src="images (2).jpg" alt=""></button>
+                    <button class="img"><img src="main.jpg " alt="">
+                    </button> 
+                     <button class="img"><img src="images (4).jpg" alt=""></button>
+                    <button class="img"><img src="images (5).jpg" alt=""></button>
+                    <button class="img"><img src="images (6).jpg" alt=""></button>
+                    <button class="img"><img src="images (7).jpg" alt=""></button>                          
+                </div>
+        </section>
+
+<!-- ###################### drag and drop ######################   -->
+        <div class="hero half2">
+            <label for="input-file" id="drop-area">
+                <input type="file" name="image/*" id="input-file" hidden>
+                <div  id="img-view">        
+                    <i class="fa-solid fa-cloud-arrow-down fa-4x img"></i>
+                    <p>Upload your Image here <br> Upload any image from desktop</p>
+                </div>
+            </label>
+        </div>
+    </div>
+</div> 
+    <!-- ###################### image slider ######################### -->
+ <div class="body">
+    <div class="container1 swiper">
+        <div class="slider-wrapper">
+            <div class = "card-list swiper-wrapper">
+               <div class=" card-item swiper-slide">
+                  <img src = "bubblelast.jpg" alt="user image"class="user-image">
+                  <h2 class="user-name">BUBBLES</h2>
+                  <p class="user-profession">Power Puff Girl</p>
+                  <button class="message-buttons">Message</button>
+               </div>
+               <div class=" card-item swiper-slide">
+                <img src = "greenbig.jpg" alt="user image"class="user-image">
+                <h2 class="user-name">BUTTER CUP</h2>
+                <p class="user-profession">Power Puff Girl</p>
+                <button class="message-buttons">Message</button>
+             </div>
+             <div class=" card-item swiper-slide">
+                <img src = "blossom.jpg" alt="user image"class="user-image">
+                <h2 class="user-name">BLOSSOM</h2>
+                <p class="user-profession">Power Puff Girl</p>
+                <button class="message-buttons">Message</button>
+             </div>
+             <div class=" card-item swiper-slide">
+                <img src = "micky.jpg" alt="user image"class="user-image">
+                <h2 class="user-name">Micky Mouse</h2>
+                <p class="user-profession">Famous Mouse</p>
+                <button class="message-buttons">Message</button>
+             </div>
+             <div class=" card-item swiper-slide">
+                <img src = "girl.jpg" alt="user image"class="user-image">
+                <h2 class="user-name">Flora</h2>
+                <p class="user-profession">Girl has Power</p>
+                <button class="message-buttons">Message</button>
+             </div>
+             <div class=" card-item swiper-slide">
+                <img src = "simpson.jpg" alt="user image"class="tom">
+                <h2 class="user-name">Simpsone</h2>
+                <p class="user-profession">True Predictions</p>
+                <button class="message-buttons">Message</button>
+             </div>
+              <div class=" card-item swiper-slide">
+                <img src = "tom.jpg" alt="user image"class=" tom">
+                <h2 class="user-name">Mr Tom</h2>
+                <p class="user-profession">Tom And Jerry</p>
+                <button class="message-buttons">Message</button>
+             </div> 
+              <div class=" card-item swiper-slide"> 
+                <img src = "tom2.jpg" alt="user image"class="user-image">
+                <h2 class="user-name">Tom</h2>
+                <p class="user-profession">Genz Favourite Cartoon</p>
+                <button class="message-buttons">Message</button>
+             </div>
+             <div class=" card-item swiper-slide">
+                <img src = "girl.jpg" alt="user image"class="user-image">
+                <h2 class="user-name">Riya</h2>
+                <p class="user-profession">I Dont Know</p>
+                <button class="message-buttons">Message</button>
+             </div> 
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-slide-btn swiper-button-prev"></div>
+            <div class="swiper-slide-btn swiper-button-next"></div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
